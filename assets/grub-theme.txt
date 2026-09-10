@@ -1,0 +1,55 @@
+title-text: ""
+desktop-image: "background.png"
+message-font: "Atkinson Hyperlegible Regular"
+message-color: "#ffffff"
+terminal-font: "Atkinson Hyperlegible Regular"
+
++ image {
+  top = 11%
+  left = 50%-450
+  width = 900
+  height = 120
+  file = "header.png"
+}
+
++ boot_menu {
+  left = 50%-440
+  top = 35%
+  width = 880
+  height = 42%
+  item_font = "Atkinson Hyperlegible Regular"
+  item_color = "#d6d6d6"
+  item_height = 56
+  item_spacing = 8
+  item_padding = 24
+  item_icon_space = 24
+  selected_item_font = "Atkinson Hyperlegible Regular"
+  selected_item_color = "#111111"
+  selected_item_pixmap_style = "select_*.png"
+  icon_width = 1
+  icon_height = 1
+  scrollbar = false
+}
+
++ progress_bar {
+  id = "__timeout__"
+  left = 50%-440
+  top = 85%
+  width = 880
+  height = 28
+  show_text = false
+  border_color = "#00000000"
+  bg_color = "#00000000"
+  fg_color = "#c532ff"
+  bar_style = "progress_clear_*.png"
+  highlight_style = "progress_fill_*.png"
+  highlight_overlay = false
+}
+
++ image {
+  left = 50%-440
+  top = 85%
+  width = 880
+  height = 28
+  file = "progress_track.png"
+}

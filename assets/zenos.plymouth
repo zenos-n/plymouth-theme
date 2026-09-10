@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=ZenOS
+Description=ZenOS boot animation
+ModuleName=script
+
+[script]
+ImageDir=@THEME@
+ScriptFile=@THEME@/zenos.script
